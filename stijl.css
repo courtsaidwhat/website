@@ -61,6 +61,17 @@ code { font-size: 0.9em; background: var(--vlak); padding: 0.1em 0.35em; border-
 
 .uitleg { color: var(--zacht); font-size: 0.92rem; }
 
+/* Lijst met Shorts (opzet 0.10, zoals MagDatZomaar) */
+.shorts { list-style: none; padding: 0; margin: 0; }
+.shorts li { padding: 1rem 0; border-top: 1px solid var(--lijn); display: flex; gap: 1rem; align-items: center; }
+.shorts li > div { min-width: 0; }
+.shorts .thumb { flex: none; display: block; line-height: 0; }
+.shorts .thumb img { width: 72px; height: 128px; object-fit: cover; border-radius: 6px; border: 1px solid var(--lijn); }
+.shorts li:last-child { border-bottom: 1px solid var(--lijn); }
+.shorts .titel { font-weight: 600; font-size: 1.05rem; }
+.shorts .info { color: var(--zacht); font-size: 0.92rem; margin-top: 0.25rem; overflow-wrap: anywhere; }
+.shorts .info a { color: var(--zacht); }
+
 /* Tekstpagina's */
 .terug { display: inline-block; margin-top: 1.5rem; }
 .tekst ul, .tekst ol { padding-left: 1.3rem; }
